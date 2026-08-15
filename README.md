@@ -10,7 +10,7 @@
 - 💻 Web Fullstack Developers
 - 🎨 UI/UX Design Enthusiast
 - 🚀 Currently building real projects, not tutorials 
-- 🎶 JINZOU FAIYA FAIBO WAIPA!!!
+- 🎶 Sandiwara Semu - rumahsakit
 
 ---
 

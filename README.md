@@ -9,7 +9,7 @@
 - 🎓 SMK Taruna Bhakti Students
 - 💻 Web Fullstack Developers
 - 🎨 UI/UX Design Enthusiast
-- 🚀 Currently building real projects, not tutorials 
+- 🚀 Currently intern at PT Indonusa System Integrator Prima
 - 🎶 Sandiwara Semu - rumahsakit
 
 ---

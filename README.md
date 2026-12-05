@@ -2,18 +2,6 @@
   <img src="https://raw.githubusercontent.com/dynrbni/dynrbni/main/header.png" alt="header" />
 </p>
 
----
-
-### 🧠 About Me
-
-- 🎓 SMK Taruna Bhakti Students
-- 💻 Web Fullstack Developers
-- 🎨 UI/UX Design Enthusiast
-- 🚀 Currently intern at PT Indonusa System Integrator Prima
-- 🎶 Sandiwara Semu - rumahsakit
-
----
-
 ### 🛠️ Tech Stack
 
 ### Frontend Web Development
